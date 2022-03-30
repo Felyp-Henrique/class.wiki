@@ -4,4 +4,4 @@ Some behaviors like **super** keywords, have one similar behavior Python's **sup
 
 This Wiki help you comprehend better the use this library and how you can improve your projects. My library is not perfect, then you can use some alternatives showed in the main page this repository. The best alternative, I can say, is [moonscript](https://moonscript.org/) project.
 
-[1. Your first class]()
+[1. Your first class](https://github.com/Felyp-Henrique/class/wiki/Your-first-class)
