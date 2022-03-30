@@ -95,7 +95,7 @@ Now, we instantiate both class and we use the method **getDistance**:
 ```lua
 -- run the complete code and look the result :D
 
-local hero = Player:new(200, 200, 'Max', 100)
+local hero = Player:new(Player.DEFAULT_X, Player.DEFAULT_Y, 'Max', 100)
 local monster = Enemy:new(400, 350, 'Monster', 180)
 
 print(hero:getDistance(monster))
