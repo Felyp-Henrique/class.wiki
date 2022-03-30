@@ -1,0 +1,3 @@
+```lua
+class = required('class')
+```
