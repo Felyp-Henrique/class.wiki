@@ -28,7 +28,7 @@ Player = class('Player', {
 })
 ```
 
-There are many things happening here. First we are importing the **class** and **super** function from **class.lua**:
+There are many things happening here. First we are importing the function **class** and function **super** from file **class.lua**:
 
 ```lua
 class = required('class').class
