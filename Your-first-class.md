@@ -63,7 +63,7 @@ Later, we define other class, **Player**. This class **inherit** the class **Poi
 Player = class('Player', {
     extends = {Point}, -- here the inheritance
 ```
-In constructor we defined with four arguments, **x**, **y**, **nickname** and **life**. In the scope of constructor we use the function **super** to call the constructor of **Point** that we inherited in our class **Player**.
+In constructor we defined with four arguments, **x**, **y**, **nickname** and **life**. In the scope of constructor we use the function **super** to call the constructor of **Point** that we inherited in our class **Player**. **Remind you, the static members is inherited too.**
 
 ```lua
 ...
