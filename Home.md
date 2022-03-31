@@ -6,3 +6,5 @@ This Wiki help you comprehend better the use this library and how you can improv
 
 * [Your first class](https://github.com/Felyp-Henrique/class/wiki/Your-first-class)
 * [The function class and function gclass](https://github.com/Felyp-Henrique/class/wiki/The-function-class-and-function-gclass)
+* [The function super](https://github.com/Felyp-Henrique/class/wiki/The-function-super)
+* [The class Object](https://github.com/Felyp-Henrique/class/wiki/The-class-Object)
