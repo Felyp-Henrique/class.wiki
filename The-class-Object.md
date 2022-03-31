@@ -6,7 +6,7 @@
 
 ## 1.3 toString
 
-# 2. Methods statics
+# 2. Statics
 
 ## 2.1 getType
 
