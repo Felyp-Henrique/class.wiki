@@ -8,7 +8,7 @@
 
 ## 1.4 constructor vs simple field
 
-## 1.5 new vs only call
+## 1.5 Any:new() vs Any()
 
 # 2. Heritage between classes
 
