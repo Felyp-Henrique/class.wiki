@@ -1,19 +1,19 @@
-# Class definition with **class** and **gclass**
+# 1. Class definition with **class** and **gclass**
 
-## class
+## 1.1 class
 
-## gclass
+## 1.2 gclass
 
-## statics
+## 1.3 statics
 
-## constructor vs simple field
+## 1.4 constructor vs simple field
 
-## new vs only call
+## 1.5 new vs only call
 
-# Heritage between classes
+# 2. Heritage between classes
 
-## extends
+## 2.1 extends
 
-## super
+## 2.2 super
 
-## Object
+## 2.3 Object
