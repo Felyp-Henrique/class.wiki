@@ -1,4 +1,4 @@
-First we will look the piece of code and then we will learn how it's works: 
+Let's look the piece of code and then let's learn how it's works: 
 
 ```lua
 class = required('class').class
