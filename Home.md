@@ -5,3 +5,4 @@ Some behaviors like **super** keywords, have one similar behavior Python's **sup
 This Wiki help you comprehend better the use this library and how you can improve your projects. My library is not perfect, then you can use some alternatives showed in the main page this repository. The best alternative is [moonscript](https://moonscript.org/) project.
 
 * [Your first class](https://github.com/Felyp-Henrique/class/wiki/Your-first-class)
+* [The function class and function gclass](https://github.com/Felyp-Henrique/class/wiki/The-function-class-and-function-gclass)
