@@ -16,7 +16,7 @@
 
 **Example**
 
-# Object() -> Object
+# Object()
 
 ## Object.getType() -> string
 
