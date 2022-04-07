@@ -1,8 +1,6 @@
-The purpose this library is help you to model your software and game better using the similar OOP of Java and Python. The features more dominant this library can remind you of Python.
+The aim this library, it's help you develop your software and game better using OOP similar Java and Python. The main features it's done think and remind you Python.
 
-Some behaviors like **super** keywords, have one similar behavior Python's **super**. Some features like class **Object** is inspired in Java, that have some methods into definition of class like **clone**, **equals**, **toString** and others.
-
-This Wiki help you comprehend better the use this library and how you can improve your projects. My library is not perfect, then you can use some alternatives showed in the main page this repository. The best alternative is [moonscript](https://moonscript.org/) project.
+This library it's not perfect. The better alternative it's [moonscript](https://moonscript.org).
 
 * [Your first class](https://github.com/Felyp-Henrique/class/wiki/Your-first-class)
 * [The function class and function gclass](https://github.com/Felyp-Henrique/class/wiki/The-function-class-and-function-gclass)
