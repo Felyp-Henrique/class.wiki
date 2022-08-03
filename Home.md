@@ -6,7 +6,7 @@ The **class** is a simple library to do **OOP** in Lua. It's based in Python and
 
 ## class
 
-The **class** method is used to define classes. Pass as arguments the definition about your class.
+The **class** method is used to define classes. Pass as argument the definition about your class.
 
 ### class(definition: table) -> class
 
