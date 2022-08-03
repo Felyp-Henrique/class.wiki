@@ -8,7 +8,7 @@ The **class** is a simple library to do **OOP** in Lua. It's based in Python and
 
 The **class** method is used to define classes. Pass as arguments the definition about your class.
 
-### class(definition) -> class
+### class(definition: table) -> class
 
 Let's see the options of _definition_:
 
@@ -30,11 +30,13 @@ Point = class {
 
 ## super
 
+### super(self: object, superclass: class) -> any
+
 ## object
 
 The **object** is the main super class. All classes inherit from **object**. The **object** class provided the minimal methods to work about objects.
 
-### object.to_string(self) -> string
+### object.to_string(self: object) -> string
 
 It returns string format of object.
 
@@ -43,7 +45,7 @@ It returns string format of object.
 "table: any_number_here"
 ```
 
-### object.clone(self) -> object
+### object.clone(self: object) -> object
 
 It returns a clone object about itself.
 
@@ -56,7 +58,7 @@ It returns a clone object about itself.
 200
 ```
 
-### object.equals(self, other) -> boolean
+### object.equals(self: object, other: object) -> boolean
 
 It returns `true` if other object is equals itself.
 
