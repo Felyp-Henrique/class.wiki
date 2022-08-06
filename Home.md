@@ -108,3 +108,14 @@ It's returns `true` if other object is equals itself.
 > obj1:equals(obj2)
 true -- or false
 ```
+
+### object.instanceof(self: object, class: class) -> boolean
+
+It's returns `true` if other object is instance of class.
+
+```lua
+> square:instanceof(object)
+true
+> square:instanceof(Point)
+true -- or false
+```
